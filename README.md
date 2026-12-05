@@ -24,3 +24,5 @@ is for local surfaces only (`platforms: ["local"]`).
 
 1. Push this folder to an internal git repo and tag it.
 2. Enterprise/Org settings → Plugins → add it under **required plugins**, pinned to the tag.
+
+Maintained by the GTM team.
